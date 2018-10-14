@@ -9,7 +9,7 @@
 按照template依据data渲染到selector指定的元素中。
 
 ## template
-渲染模板，Object可以包含以下属性：
+渲染模板，Object，可以包含以下属性：
 
 ### e
 指定渲染出的DOM element的元素名
