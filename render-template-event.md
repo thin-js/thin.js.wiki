@@ -13,7 +13,7 @@
         }
     }
 
-event的成员名作为侦听的事件名，值函数为event handler。
+event的成员名作为侦听的事件名，值函数作为event handler。
 
 handler的传入参数结构如下：
 
