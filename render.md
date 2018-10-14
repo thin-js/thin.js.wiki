@@ -31,8 +31,8 @@
 ### selected
 指定selected值
 
-### click
+### [[click|render/click]]
 点击事件
 
-### event
+### [[event|render/event]]
 绑定事件侦听器
