@@ -1,4 +1,4 @@
-## datapath
+## datapath : 绑定数据
 
 使用[[数据漫游器|render/datarover]]将数据绑定到节点，常用于将数组绑定到表行节点渲染表格。
 
