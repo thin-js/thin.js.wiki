@@ -14,26 +14,26 @@
 ### e
 指定渲染出的DOM element的元素名
 
-### [[t|render/t]]
+### [[t|render/template/t]]
 渲染到元素中的内容的模板。
 
-### [[datapath|render/datapath]]
+### [[datapath|render/template/datapath]]
 数据路径
 
-### [[a|render/a]]
+### [[a|render/template/a]]
 设置属性
 
-### [[style|render/style]]
+### [[style|render/template/style]]
 设置样式
 
-### [[options|render/options]]
+### [[options|render/template/options]]
 生成options
 
-### [[selected|render/selected]]
+### [[selected|render/template/selected]]
 指定selected值
 
-### [[click|render/click]]
+### [[click|render/template/click]]
 点击事件
 
-### [[event|render/event]]
+### [[event|render/template/event]]
 绑定事件侦听器
