@@ -12,5 +12,5 @@
 数据
 
 ## [[template|render/template]]
-渲染模板，Object，可以包含以下属性：
+渲染模板, 参考 [[t|render/template/t]]
 
