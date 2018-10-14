@@ -14,22 +14,22 @@
 ### e
 指定渲染出的DOM element的元素名
 
-### t
+### [[t|render/t]]
 渲染到元素中的内容的模板。
 
-### datapath
+### [[datapath|render/datapath]]
 数据路径
 
-### a
+### [[a|render/a]]
 设置属性
 
-### style
+### [[style|render/style]]
 设置样式
 
-### options
+### [[options|render/options]]
 生成options
 
-### selected
+### [[selected|render/selected]]
 指定selected值
 
 ### [[click|render/click]]
