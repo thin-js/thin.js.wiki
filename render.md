@@ -9,7 +9,7 @@
 按照template依据data渲染到selector指定的元素中。
 
 ## data
-数据
+数据，可以是object或者array类型。
 
 ## [[template|render/template]]
 渲染模板, 参考 [[t|render/template/t]]
