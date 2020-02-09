@@ -29,7 +29,7 @@ $(selector).render({
 
 * [[基本语法|render]]
 * [[模板|render/template]]
-* [[if|render/template]]
+* [[if 结构]]
 * [[switch case|render/template/switch]]
 * [[控制样式]]
 * [[使用数据]]
