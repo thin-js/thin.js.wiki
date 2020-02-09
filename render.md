@@ -11,6 +11,6 @@
 ## data
 数据，可以是object或者array类型。
 
-## [[template|render/template]]
-渲染模板, 参考 [[t|render/template/t]]
+## template
+渲染模板, 参考 [[模板]]
 
