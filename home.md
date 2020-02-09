@@ -28,7 +28,7 @@ $(selector).render({
 ## render 渲染器
 
 * [[基本语法|render]]
-* [[在渲染器中使用模板|render/template]]
+* [[模板|render/template]]
 * [[if|render/template]]
 * [[switch case|render/template/switch]]
 
