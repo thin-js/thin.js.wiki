@@ -16,7 +16,7 @@ thin.js目前可以使用以下六种模板：
 "good morning [[属性名]]~！"
 ```
 
-## element 模板
+## [[element 模板|render element template]]
 用于生成html element。
 
 ``` javascript
