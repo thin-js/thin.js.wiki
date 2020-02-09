@@ -28,9 +28,9 @@ $(selector).render({
 ## render 渲染器
 
 * [[基本语法|render]]
-* [[模板|render/template]]
+* [[模板]]
 * [[if 结构]]
-* [[switch case|render/template/switch]]
+* [[switch case 结构]]
 * [[控制样式]]
 * [[使用数据]]
 * [[处理事件]]
