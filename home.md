@@ -3,7 +3,7 @@
 
 ## 开始使用
 
-* 添加对jquery的引用,thinjs.com上的版本为3.4.1。
+* 添加对jquery的引用,thinjs.com上的版本为3.4.1，你也可以从其他源引用jquery。
 ``` html
 <script src="http://thinjs.com/jquery.js"></script>
 ```
