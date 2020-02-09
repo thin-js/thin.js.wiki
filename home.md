@@ -27,13 +27,15 @@ $(selector).render({
  
 ## render 渲染器
 
-* [[基本语法|render]]
-* [[模板]]
-* [[if 结构]]
-* [[switch case 结构]]
-* [[控制样式]]
-* [[使用数据]]
-* [[处理事件]]
+1. [[基本语法|render]]
+1. [[模板]]
+1. [[element 模板|模板 : element]]
+    1. [[控制样式|模板 : element : 控制样式]]
+    1. [[使用数据|模板 : element : 使用数据]]
+    1. [[处理事件|模板 : element : 处理事件]]
+    1. [[生成元素属性|模板 : element : 生成元素属性]]
+1. [[if 结构|模板 : if 结构]]
+1. [[switch case 结构|模板 : switch case 结构]]
 
 ## poplayer 弹出层
 
