@@ -31,6 +31,9 @@ $(selector).render({
 * [[模板|render/template]]
 * [[if|render/template]]
 * [[switch case|render/template/switch]]
+* [[控制样式]]
+* [[使用数据]]
+* [[处理事件]]
 
 ## poplayer 弹出层
 
