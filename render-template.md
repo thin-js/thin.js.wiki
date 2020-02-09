@@ -10,7 +10,16 @@ thin.js目前可以使用以下六种模板：
 1. 前述五种模板组成的数组
 
 
-## template
+
+## 字符串模板
+
+
+## element
+
+``` javascript
+{e:"div",t:"hello world"}
+```
+
 渲染模板，Object，可以包含以下属性：
 
 ### e
@@ -39,4 +48,32 @@ thin.js目前可以使用以下六种模板：
 
 ### [[event|render/template/event]]
 绑定事件侦听器
+
+## if
+``` javascript
+{
+   if: (poledance.user !== undefined && poledance.user.maker !== undefined),
+   then: {
+      e: "tab-nav",
+      t: "warehouse",
+      click: poledance.warehouse
+   },
+   else: "hahaha!"
+}
+```
+## switch case
+``` javascript
+{
+   switch:"[[参数]]",
+   case:{
+       "条件1":"template1",
+       "条件2":"template2"
+       default:"default template"
+   }
+}
+```
+## 函数模板
+
+## 模板数组
+
 
