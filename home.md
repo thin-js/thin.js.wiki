@@ -25,7 +25,7 @@ $(selector).render({
 ```
 
  
-## render 渲染器
+## [[render]] 渲染器
 
 1. [[基本语法|render]]
 1. [[模板]]
@@ -37,8 +37,8 @@ $(selector).render({
 1. [[if 结构|模板 : if 结构]]
 1. [[switch case 结构|模板 : switch case 结构]]
 
-## poplayer 弹出层
-
+## [[poplayer]] 弹出层
+弹窗渲染器
 
 ## tab 标签
 
