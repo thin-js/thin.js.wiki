@@ -11,10 +11,13 @@ thin.js目前可以使用以下六种模板：
 
 
 
-## 字符串模板
+## 串模板
+``` javascript
+"good morning [[属性名]]~！"
+```
 
-
-## element
+## element 模板
+用于生成html element。
 
 ``` javascript
 {e:"div",t:"hello world"}
@@ -49,19 +52,19 @@ thin.js目前可以使用以下六种模板：
 ### [[event|render/template/event]]
 绑定事件侦听器
 
-## if
+## if 结构
+用于根据条件真假决定使用哪个模板。
+
 ``` javascript
 {
-   if: (poledance.user !== undefined && poledance.user.maker !== undefined),
-   then: {
-      e: "tab-nav",
-      t: "warehouse",
-      click: poledance.warehouse
-   },
-   else: "hahaha!"
+   if: 布尔表达式|判断函数,
+   then: 真模板,
+   else: 假模板
 }
 ```
-## switch case
+## switch case 结构
+用于根据条件决定在一组模板中使用哪一个。
+
 ``` javascript
 {
    switch:"[[参数]]",
