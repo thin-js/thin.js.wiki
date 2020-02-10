@@ -36,6 +36,7 @@ $(selector).render({
     1. [[生成元素属性|模板 : element : 生成元素属性]]
 1. [[if 结构|模板 : if 结构]]
 1. [[switch case 结构|模板 : switch case 结构]]
+1. [[foreach 结构|模板 : foreach 结构]]
 
 ## [[poplayer]] 弹出层
 弹窗渲染器
