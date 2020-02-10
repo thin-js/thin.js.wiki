@@ -1,4 +1,4 @@
-foreach 结构的主要职能是装逼，装得好像foreach循环我也有一样，其实它的职能早就通过element的datapath实现过了，副作用是可以改善以下模板的可读性。
+foreach 结构的主要职能是装逼，装得好像foreach循环我也有一样，其实它的职能早就通过element的datapath实现过了，副作用是可以改善一点模板代码的可读性。
 ### 基本语法
 ``` JavaScript
 {
