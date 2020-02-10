@@ -78,6 +78,19 @@ $(selector).render({
 ### 使用bind属性实现双向数据绑定
 
 如果在element模板中使用了bind属性指定了数据路径，则在元素渲染时可以将相应的数据作为dom元素的值渲染出来，同时当dom元素的值发生变化时，thin.js也会用onchange事件捕获，并根据数据路径反向将数据自动更新到数据源中。
+``` javascript
+var data={name:"lee",age:"16"};  
+$("container").render({
+   data:data,
+   template:{e:"form",t:[
+      {e:"input",bind:"name"},
+      {e:"input",bind:"age"}
+   ]}
+});
+
+
+```
+
 
 ### 在事件中使用数据
 在click事件以及用event捕获的其他事件中，thin.js会将触发事件的dom元素、原始数据以及输入的新数据传给事件处理函数。
