@@ -87,8 +87,6 @@ $("container").render({
       {e:"input",bind:"age"}
    ]}
 });
-
-
 ```
 
 
